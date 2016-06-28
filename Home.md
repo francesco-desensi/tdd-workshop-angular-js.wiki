@@ -6,6 +6,9 @@ In this workshop we will be exploring core TDD concepts and approaches using Ang
 # Index
 
 [Course Agenda](agenda)
+
 [Workspace Setup](workspace-setup)
+
+[Feature Requests](feature-requests)
 
 
