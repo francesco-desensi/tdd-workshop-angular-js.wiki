@@ -1,11 +1,11 @@
-Mocking and Stubbing
-Overview of Karma + Jasmine Spies
-Best Practices
+Mocking and Stubbing  
+Overview of Karma + Jasmine Spies  
+Best Practices  
 * Naming and Organizing tests
 * Patterns
-Testing with Angular
+Testing with Angular  
 * Dependency Injection
-Hands-on Workshop
+Hands-on Workshop  
 * Overview
 * Workspace setup
 * Review "stories"
