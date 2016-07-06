@@ -31,7 +31,11 @@ npm config set https-proxy http://proxy.company.com:88
 
 ## Getting the source code
 
-TODO
+To clone a copy of the workshop repository run the following command in the directory you would like to place your workspace:
+
+```
+https://github.com/francesco-desensi/tdd-workshop-angular-js.git
+```
 
 ## Downloading Dependencies
 
