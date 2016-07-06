@@ -24,10 +24,10 @@ Install Node.JS on your computer if is not already installed. Please use the cur
 
 Again, if you are behind a proxy you will also need to configure node to work with it. You can run the following commands to do so:
 
-`
+```
 npm config set proxy http://proxy.company.com:88
 npm config set https-proxy http://proxy.company.com:88
-`
+```
 
 ## Getting the source code
 
