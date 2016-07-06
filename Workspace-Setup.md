@@ -10,7 +10,15 @@ This page will provide instructions on how to setup your environment for partici
 
 ## Dependencies
 
+### GIT
+
 Install git if it is not already installed. Instructions can be found [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
+
+If developing on the GE network you will need to configure your proxy. This can be done with the following command:
+
+`git config --global http.proxy http://http-proxy.health.ge.com:88`
+
+### Node.JS
 
 Install Node.JS on your computer if is not already installed. Please use the current LTS build. It can be downloaded from [NodeJS.org](https://nodejs.org/en/#download)
 
