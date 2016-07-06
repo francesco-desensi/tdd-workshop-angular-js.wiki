@@ -16,11 +16,18 @@ Install git if it is not already installed. Instructions can be found [here](htt
 
 If developing on the GE network you will need to configure your proxy. This can be done with the following command:
 
-`git config --global http.proxy http://http-proxy.health.ge.com:88`
+`git config --global http.proxy http://proxy.company.com:88`
 
 ### Node.JS
 
 Install Node.JS on your computer if is not already installed. Please use the current LTS build. It can be downloaded from [NodeJS.org](https://nodejs.org/en/#download)
+
+Again, if you are behind a proxy you will also need to configure node to work with it. You can run the following commands to do so:
+
+`
+npm config set proxy http://proxy.company.com:88
+npm config set https-proxy http://proxy.company.com:88
+`
 
 ## Getting the source code
 
