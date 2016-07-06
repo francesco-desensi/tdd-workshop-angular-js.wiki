@@ -37,9 +37,19 @@ To clone a copy of the workshop repository run the following command in the dire
 https://github.com/francesco-desensi/tdd-workshop-angular-js.git
 ```
 
-## Downloading Dependencies
+## Downloading and Installing Dependencies
 
-TODO
+To download and install the dependencies needed to work with the project first install all of the node dependencies:
+
+```
+npm install
+```
+
+Then you can install all of the front-end dependencies by running
+
+```
+bower install
+```
 
 # Running the application
 
