@@ -53,6 +53,10 @@ bower install
 
 # Running the application
 
-TODO
+Run the application with the following command..
+
+```
+gulp serve
+```
 
 
