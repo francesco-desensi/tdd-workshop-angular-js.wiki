@@ -38,6 +38,8 @@ git clone https://github.com/francesco-desensi/tdd-workshop-angular-js.git
 ```
 
 ## Downloading and Installing Dependencies
+_Note: If you are on OS X you must install XCode prior to running these steps._
+
 
 To download and install the dependencies needed to work with the project first install all of the node dependencies:
 
