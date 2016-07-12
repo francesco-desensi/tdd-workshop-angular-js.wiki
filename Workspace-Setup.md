@@ -72,7 +72,7 @@ Error: unable to get local issuer certificate
     at TLSWrap.ssl.onclienthello.ssl.oncertcb.ssl.onnewsession.ssl.onhandshakedone (_tls_wrap.js:424:38)
 ```
 
-You may need to disable strict ssl for NPM. This seems to be related to issues with certain proxies.
+You may need to disable strict ssl for NPM. This seems to be related to issues with certain proxies. This can be done by running `npm set strict-ssl false`
 
 ## Unable to install bower due to EACESS error
 
