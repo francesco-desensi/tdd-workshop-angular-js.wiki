@@ -54,7 +54,9 @@ To download and install the dependencies needed to work with the project first i
 
 Then you can install all of the front-end dependencies by first installing bower by running `npm install -g bower` and then running `bower install`. 
 
+## Gulp
 
+The application uses gulp as a task runner so you will need to install its CLI globally as well. You can do this with `npm install -g gulp-cli`.
 
 # Running the application
 
