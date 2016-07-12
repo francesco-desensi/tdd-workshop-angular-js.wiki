@@ -74,7 +74,7 @@ Error: unable to get local issuer certificate
 
 You may need to disable strict ssl for NPM. This seems to be related to issues with certain proxies.
 
-## Unable to install bower
+## Unable to install bower due to EACESS error
 
 If you get an error such as this after running `npm install -g bower`
 
@@ -97,3 +97,17 @@ npm ERR!   path: '/usr/local/lib/node_modules/bower'
 ```
 
 It likely means that you did not have permissions to write to the directory specified in the path property of the error response. This may not be the best solution, but you can try running `sudo npm install -g bower` and see if that resolves the issue. If this still does not work, you can provide your user with permissions to the directory node is trying to write to, in this case "/usr/local/lib/node_modules/". You can do this by running `sudo chown -R $(whoami) /usr/local/lib/node_modules/`. Please note that changing permissions may have consequences so be careful when doing this.
+
+## Unable to run bower install due to EACCES error.
+
+Please see notes above regarding running the chown command. Note that you should not run bower using sudo and it will complain about it if you try.
+
+## Unable to run bower install due to ECMDERR on OS X
+
+If you see this error
+
+```
+ECMDERR Failed to execute "git ls-remote --tags --heads https://github.com/yuanqing/malarkey.git", exit code of #69   Agreeing to the Xcode/iOS license requires admin privileges, please re-run as root via sudo.
+```
+
+You likely did you accept the XCode license agreement. You can do this by running the command `sudo xcodebuild -license`.
