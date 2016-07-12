@@ -41,17 +41,9 @@ git clone https://github.com/francesco-desensi/tdd-workshop-angular-js.git
 _Note: If you are on OS X you must install XCode prior to running these steps._
 
 
-To download and install the dependencies needed to work with the project first install all of the node dependencies:
+To download and install the dependencies needed to work with the project first install all of the node dependencies by running the command `npm install`.
 
-```
-npm install
-```
-
-Then you can install all of the front-end dependencies by running
-
-```
-bower install
-```
+Then you can install all of the front-end dependencies by first installing bower by running `npm install -g bower` and then running `bower install`.
 
 # Running the application
 
