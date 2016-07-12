@@ -14,7 +14,7 @@ This page will provide instructions on how to setup your environment for partici
 
 Install git if it is not already installed. Instructions can be found [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
 
-If developing on the GE network you will need to configure your proxy. This can be done with the following command:
+If developing behind a proxy you will need to configure your proxy. This can be done with the following command:
 
 `git config --global http.proxy http://proxy.company.com:88`
 
@@ -22,7 +22,16 @@ If developing on the GE network you will need to configure your proxy. This can 
 
 Install Node.JS on your computer if is not already installed. Please use the current LTS build. For Windows it can be downloaded from [NodeJS.org](https://nodejs.org/en/#download). However on OS X and Linux, I would recommend using [NVM](https://github.com/creationix/nvm) to install node.
 
-Again, if you are behind a proxy you will also need to configure node to work with it. You can run the following commands to do so:
+If you do chose to install node via NVM, and you are behind a proxy, make sure you export the following environment variables:
+
+```
+export http_proxy="http://$your_proxy:$port"
+export https_proxy="http://$your_proxy:$port"
+export HTTP_PROXY="http://$your_proxy:$port"
+export HTTPS_PROXY="http://$your_proxy:$port"
+```
+
+Also, after installing node, if you are behind a proxy you will also need to configure node to work with it. You can run the following commands to do so:
 
 ```
 npm config set proxy http://proxy.company.com:88
