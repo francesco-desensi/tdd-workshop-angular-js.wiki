@@ -61,4 +61,23 @@ Run the application with the following command..
 gulp serve
 ```
 
+# Debugging
+
+## Unable to install node dependencies
+
+If you are seeing errors such as the one below after running npm install...
+
+```
+Error making request.
+Error: unable to get local issuer certificate
+    at Error (native)
+    at TLSSocket.<anonymous> (_tls_wrap.js:1017:38)
+    at emitNone (events.js:67:13)
+    at TLSSocket.emit (events.js:166:7)
+    at TLSSocket._init.ssl.onclienthello.ssl.oncertcb.TLSSocket._finishInit (_tls_wrap.js:582:8)
+    at TLSWrap.ssl.onclienthello.ssl.oncertcb.ssl.onnewsession.ssl.onhandshakedone (_tls_wrap.js:424:38)
+```
+
+You may need to disable strict ssl for NPM. This seems to be related to issues with certain proxies.
+
 
