@@ -20,7 +20,7 @@ If developing on the GE network you will need to configure your proxy. This can 
 
 ### Node.JS
 
-Install Node.JS on your computer if is not already installed. Please use the current LTS build. For Windows it can be downloaded from [NodeJS.org](https://nodejs.org/en/#download). However on OS X, I would recommend using [NVM](https://github.com/creationix/nvm).
+Install Node.JS on your computer if is not already installed. Please use the current LTS build. For Windows it can be downloaded from [NodeJS.org](https://nodejs.org/en/#download). However on OS X and Linux, I would recommend using [NVM](https://github.com/creationix/nvm) to install node.
 
 Again, if you are behind a proxy you will also need to configure node to work with it. You can run the following commands to do so:
 
