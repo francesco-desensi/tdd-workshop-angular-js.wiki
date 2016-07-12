@@ -43,7 +43,9 @@ _Note: If you are on OS X you must install XCode prior to running these steps._
 
 To download and install the dependencies needed to work with the project first install all of the node dependencies by running the command `npm install`.
 
-Then you can install all of the front-end dependencies by first installing bower by running `npm install -g bower` and then running `bower install`.
+Then you can install all of the front-end dependencies by first installing bower by running `npm install -g bower` and then running `bower install`. 
+
+
 
 # Running the application
 
@@ -72,4 +74,26 @@ Error: unable to get local issuer certificate
 
 You may need to disable strict ssl for NPM. This seems to be related to issues with certain proxies.
 
+## Unable to install bower
 
+If you get an error such as this after running `npm install -g bower`
+
+```
+npm ERR! Darwin 14.5.0
+npm ERR! argv "/usr/local/bin/node" "/usr/local/bin/npm" "install" "-g" "bower"
+npm ERR! node v4.4.7
+npm ERR! npm  v2.15.8
+npm ERR! path /usr/local/lib/node_modules/bower
+npm ERR! code EACCES
+npm ERR! errno -13
+npm ERR! syscall rmdir
+npm ERR! Error: EACCES: permission denied, rmdir '/usr/local/lib/node_modules/bower'
+npm ERR!     at Error (native)
+npm ERR!  { [Error: EACCES: permission denied, rmdir '/usr/local/lib/node_modules/bower']
+npm ERR!   errno: -13,
+npm ERR!   code: 'EACCES',
+npm ERR!   syscall: 'rmdir',
+npm ERR!   path: '/usr/local/lib/node_modules/bower'
+```
+
+It likely means that you did not have permissions to write to the directory specified in the path property of the error response. This may not be the best solution, but you can try running `sudo npm install -g bower` and see if that resolves the issue. If this still does not work, you can provide your user with permissions to the directory node is trying to write to, in this case "/usr/local/lib/node_modules/". You can do this by running `sudo chown -R $(whoami) /usr/local/lib/node_modules/`. Please note that changing permissions may have consequences so be careful when doing this.
