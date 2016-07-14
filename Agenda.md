@@ -1,6 +1,4 @@
 # Prior to Workshop
-
-Prior to class starting
 * Workspace setup
 
 # Day of Workshop
