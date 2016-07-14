@@ -1,7 +1,14 @@
+# Prior to Workshop
+
 Prior to class starting
 * Workspace setup
 
-Grab Lunch (12:00-12:30)
+# Day of Workshop
+
+Introduction
+* Why TDD
+
+Grab Lunch (12:00-12:15)
 
 Mocking and Stubbing w/ Chris (12:30-1:00)
 
