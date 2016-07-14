@@ -3,7 +3,7 @@
 
 # Day of Workshop
 
-Introduction
+Introduction w/ Francesco (11:30 - 12:00)
 * Why TDD
 
 Grab Lunch (12:00-12:15)
