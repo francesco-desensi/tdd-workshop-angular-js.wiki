@@ -1,17 +1,21 @@
-Mocking and Stubbing
+Prior to class starting
+* Workspace setup
 
-Overview of Karma + Jasmine Spies
+Grab Lunch (12:00-12:30)
 
-Best Practices  
+Mocking and Stubbing w/ Chris (12:30-1:00)
+
+Overview of Karma + Jasmine Spies w/ Chris (1:00-1:30)
+
+Testing with Angular w/ Mike (1:30 - 2:30)
+* Dependency Injection
+* Best Practices 
 * Naming and Organizing tests
 * Patterns
+* John Papa style guide
 
-Testing with Angular  
-* Dependency Injection
-
-Hands-on Workshop  
+Hands-on Workshop w/ Francesco (2:30-5:00)
 * Overview
-* Workspace setup
 * Review "stories"
 * Group led feature implementation.
 * Breakout and pair programming
