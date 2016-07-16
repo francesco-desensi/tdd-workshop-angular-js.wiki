@@ -4,7 +4,6 @@ This page will provide instructions on how to setup your environment for partici
 # Pre-requisites
 * Your favorite IDE (The instructors will be using IntelliJ/Webstorm)
 * Administrator rights on your computer
-* TODO: A github account???
 
 # Setup
 
@@ -64,6 +63,22 @@ Run the application with the following command..
 
 ```
 gulp serve
+```
+
+Any changes you make to the UI will be automatically reloaded, however changes to the services will not be. If you need to make a change to the services you will not stop and then run gulp serve again.
+
+# Testing the Application
+
+You can run the UI unit tests by running
+
+```
+gulp test
+```
+
+You can run the unit tests for the services by running the following:
+
+```
+gulp test-server
 ```
 
 # Debugging
