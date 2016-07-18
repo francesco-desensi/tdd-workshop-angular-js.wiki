@@ -3,9 +3,9 @@
 
 # Day of Workshop
 
-Introduction w/ Francesco (11:30 - 12:00)
-
 Grab Lunch (12:00-12:15)
+
+Introduction w/ Francesco (12:15-12:30)
 
 Mocking and Stubbing w/ Chris (12:30-1:00)
 
