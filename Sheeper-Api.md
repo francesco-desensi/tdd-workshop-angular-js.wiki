@@ -48,6 +48,12 @@ Request Body:
 GET: /api/users/
 ````
 
+## Search for a user
+
+````
+GET: /api/users?username={username}
+````
+
 ## Getting a single user
 
 ````
