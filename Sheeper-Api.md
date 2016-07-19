@@ -20,3 +20,15 @@ Request Body:
   author: '/api/users/{id}'
 }
 ````
+
+## Deleting a Bleet
+
+````
+DELETE: /api/bleets/{id}
+````
+
+## Patching a Bleet
+
+````
+PATCH: /api/bleets/{id}
+````
