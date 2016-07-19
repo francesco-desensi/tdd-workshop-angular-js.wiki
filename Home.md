@@ -6,7 +6,8 @@ In this workshop we will be exploring core TDD concepts and approaches using Ang
 # Table of Contents
 
 [Course Agenda](agenda)  
-[Workspace Setup](workspace-setup)  
+[Workspace Setup](workspace-setup)
+[Sheeper API](sheeper-api) 
 [Feature Requests](feature-requests)  
 
 
