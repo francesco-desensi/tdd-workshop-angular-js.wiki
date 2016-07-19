@@ -39,3 +39,37 @@ Request Body:
   text: string
 }
 ````
+
+# Users
+
+## Getting all the users
+
+````
+GET: /api/users/
+````
+
+## Getting a single user
+
+````
+GET: /api/users/{id}
+````
+
+## Posting a new bleet
+
+````
+POST: /api/users/
+````
+
+Request Body:
+````
+{
+  username: string,
+  fullName: string
+}
+````
+
+## Deleting a Bleet
+
+````
+DELETE: /api/users/{id}
+````
