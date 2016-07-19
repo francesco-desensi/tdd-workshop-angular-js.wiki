@@ -32,3 +32,10 @@ DELETE: /api/bleets/{id}
 ````
 PATCH: /api/bleets/{id}
 ````
+
+Request Body:
+````
+{
+  text: string
+}
+````
